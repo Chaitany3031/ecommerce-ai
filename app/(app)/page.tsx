@@ -1,7 +1,7 @@
 // import { Button } from "@/components/ui/button";
 // import Image from "next/image";
 
-import { CategoryTiles } from "@/components/LandinPage/CategoryTiles";
+import { CategoryTiles } from "@/components/CategoryTiles";
 import { FeaturedCarousel } from "@/components/LandinPage/FeaturedCarousel";
 import { FeaturedCarouselSkeleton } from "@/components/LandinPage/FeaturedCarouselSkeleton";
 import { ProductSection } from "@/components/LandinPage/ProductSection";
