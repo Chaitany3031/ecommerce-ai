@@ -2,9 +2,8 @@
 
 import { useEffect, useState, useCallback, useMemo } from "react";
 import { client } from "@/sanity/lib/client";
-import type { CartItem } from "@/lib/store/cart-store";
 import { PRODUCTS_BY_IDS_QUERY } from "@/sanity/queries/products";
-import {useQuery} from "@sanity/sdk-react"
+import type { CartItem } from "@/lib/store/cart-store";
 
 export interface StockInfo {
   productId: string;
@@ -30,10 +29,7 @@ interface UseCartStockReturn {
 export function useCartStock(items: CartItem[]): UseCartStockReturn {
   const [stockMap, setStockMap] = useState<StockMap>(new Map());
   const [isLoading, setIsLoading] = useState(false);
-  const {data:products}=useQuery({
-    query:
 
-  })
   // Memoize product IDs to use as stable dependency
   const productIds = useMemo(
     () => items.map((item) => item.productId),
